@@ -1,0 +1,24 @@
+# mv-build run artifacts (if anyone points outdir into the repo)
+mv-build/
+runs/
+*.lessons.md
+lessons.md
+
+# secrets — never commit
+.env
+.env.*
+*.key
+*.pem
+mv-build.config.json
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# node (in case anyone adds tooling later)
+node_modules/
+npm-debug.log*
